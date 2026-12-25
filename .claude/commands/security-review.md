@@ -1,3 +1,6 @@
+---
+effort: high
+---
 # Security Review — bioETH PRS
 
 You are performing a security audit of the bioETH PRS smart contracts. This project uses Fully Homomorphic Encryption (fhEVM / TFHE) on Ethereum, so the threat model covers both standard Solidity vulnerabilities **and** FHE-specific attack vectors.
